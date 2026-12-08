@@ -1,4 +1,6 @@
- git clone https://github.com/abnervictorfelipedasilva-dev/free-claude-code
+git clone https://github.com/abnervictorfelipedasilva-dev/free-claude-code
+cd free-claude-codegit clone https://github.com/abnervictorfelipedasilva-dev/free-claude-code
+cd free-claude-code git clone https://github.com/abnervictorfelipedasilva-dev/free-claude-code
 cd free-claude-codeclaude<div align="center">
 
 <h1>
