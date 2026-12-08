@@ -1,4 +1,5 @@
-claude<div align="center">
+ git clone https://github.com/abnervictorfelipedasilva-dev/free-claude-code
+cd free-claude-codeclaude<div align="center">
 
 <h1>
   <picture>
